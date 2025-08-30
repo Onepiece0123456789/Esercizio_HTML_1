@@ -1,0 +1,18 @@
+shorcut:
+
+CTRL + c = copia
+CTRL + v = incolla
+CTRL + x = taglia
+CTRL + z = annulla modifiche
+CTRL + y = ripristina modifiche annullate
+CTRL + ù / CTRL + k + c / shift + alt + a = commentare 
+CTRL + b = apre/chiude barra laterale
+CTRL + s = salvare
+ CTRL + d = multiselettore (esc per uscire dalla multiselezione)
+ alt + frecce direzionali = sposta riga di codice
+ CTRL + a = seleziona tutto
+ CTRL + j = apre il terminale (bash) all'interno di visual studio code
+ CTRL + f = cerca parola all'interno della pagina
+ CTRL + p = apre barra di ricerca file
+ CTRL + shift + p = apre lista di comandi funzionalità vsc
+ alt + z = non fa generare lo scroll orizzontale
